@@ -4,7 +4,7 @@ A one-page view of a company's filings for business owners, CAs and lawyers: wha
 
 The bundled company, Tarangini Packaging Private Limited, and all its figures are made up.
 
-**Live site:** [https://filing-story-vedansh.netlify.app/](https://filing-story-vedansh.netlify.app/)
+**Live site:** [https://file-story-4yay.vercel.app/](https://file-story-4yay.vercel.app/)
 
 ## Features
 
@@ -125,3 +125,7 @@ I used Claude to study the data, plan the architecture and page, write the code 
 That testing found edge cases the first version and its tests missed, including conflicting records appearing as events, unrelated loan records being matched, "Not revised" being read as a revision, and very large values becoming `Infinity`. Each was reproduced, fixed and covered by a regression test.
 
 I set the direction on the main choices: keeping reported figures unchanged, avoiding assumptions not supported by the data, using vanilla JavaScript and defining the visual design. I also reviewed the site locally and asked for UI changes.
+
+## AI Conversations
+
+[Browse the original Claude and ChatGPT conversations](./ai-chats/) about the filing analysis, implementation and independent testing.
